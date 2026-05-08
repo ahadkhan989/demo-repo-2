@@ -1,2 +1,2 @@
 # demo-repo-2
-This is demo repo
+This is Demo repo
